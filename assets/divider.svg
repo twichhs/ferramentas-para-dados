@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="20" viewBox="0 0 1000 20" role="img" aria-label="divisor">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#E11D48" stop-opacity="0"/><stop offset=".5" stop-color="#E11D48" stop-opacity=".7"/><stop offset="1" stop-color="#E11D48" stop-opacity="0"/></linearGradient>
+<radialGradient id="d"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#FF4D6D"/><stop offset="1" stop-color="#E11D48" stop-opacity="0"/></radialGradient></defs>
+<style>.dot { animation: run 5s ease-in-out infinite; } @keyframes run { 0% { transform: translateX(80px); opacity:0 } 15%,85% { opacity:1 } 100% { transform: translateX(920px); opacity:0 } }</style>
+<line x1="0" y1="10" x2="1000" y2="10" stroke="url(#g)" stroke-width="1.2"/>
+<g transform="translate(500 10) rotate(45)"><rect x="-4" y="-4" width="8" height="8" fill="#0B0B0F" stroke="#E11D48" stroke-width="1.5"/></g>
+<circle class="dot" cx="0" cy="10" r="9" fill="url(#d)"/>
+</svg>
